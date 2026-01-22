@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MJ Resume Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- jsPDF & html2canvas for PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- docx & FileSaver for Word -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/docx/9.1.1/docx.umd.js"></script>
+</head>
+<body>
+  <!-- Header with name and contacts -->
+  <header class="cv-header">
+    <div>
+      <h1>MJ</h1>
+      <h3>Full Stack Developer</h3>
+      <p>Email: mj@example.com | Phone: +63 912 345 6789 | Philippines</p>
+    </div>
+    <div class="cv-actions">
+      <button onclick="downloadPDF()">Download PDF</button>
+      <button onclick="downloadWord()">Download Word</button>
+    </div>
+  </header>
+
+  <main class="cv-container">
+    <!-- Professional Summary -->
+    <section class="cv-section">
+      <h2>Professional Summary</h2>
+      <p>Full Stack Developer experienced in .NET, C#, Angular, React, TypeScript, Azure Cloud, Graph API. Skilled in building enterprise-grade applications and modern web solutions.</p>
+    </section>
+
+    <!-- Skills -->
+    <section class="cv-section">
+      <h2>Technical Skills</h2>
+      <div class="skill"><span>.NET / C#</span><div class="bar"><div class="fill" style="width:90%"></div></div></div>
+      <div class="skill"><span>Angular</span><div class="bar"><div class="fill" style="width:92%"></div></div></div>
+      <div class="skill"><span>React</span><div class="bar"><div class="fill" style="width:85%"></div></div></div>
+      <div class="skill"><span>TypeScript</span><div class="bar"><div class="fill" style="width:90%"></div></div></div>
+      <div class="skill"><span>Azure Cloud</span><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+      <div class="skill"><span>Microsoft Graph API</span><div class="bar"><div class="fill" style="width:75%"></div></div></div>
+    </section>
+
+    <!-- Experience -->
+    <section class="cv-section">
+      <h2>Work Experience</h2>
+      <div class="experience">
+        <h3>Full Stack Developer @ ABC Corp</h3>
+        <span>2020 - 2023</span>
+        <p>Developed and maintained enterprise web applications using Angular, React, and .NET. Led cloud migration to Azure.</p>
+      </div>
+      <div class="experience">
+        <h3>Software Engineer @ XYZ Ltd</h3>
+        <span>2018 - 2020</span>
+        <p>Built enterprise apps, integrated Microsoft Graph API, and improved system performance.</p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="education">
+        <h3>BSc Computer Science</h3>
+        <span>University A | 2014 - 2018</span>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://mjgeotina.github.io/hotel-finder-app/" target="_blank">Hotel Finder</a></li>
+        <li><a href="https://taskmanager.com" target="_blank">Task Manager App</a></li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer class="cv-footer">
+      <p>© 2026 MJ. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
